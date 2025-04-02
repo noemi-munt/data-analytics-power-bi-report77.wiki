@@ -1,4 +1,4 @@
-## Data Sources & Model
+## Data Sources
 **Imported Tables:**  
 - `Orders` is imported from an Azure SQL Database
 - `Stores` is imported from an Azure Blob Storage
@@ -11,8 +11,7 @@
   - Removed null/empty/duplicate records  
   - Deleted unnecessary columns  
   - Ensured consistent naming conventions  
-
-**Data Model:**  
+## Data Model 
 - Built a **star schema** to optimise query performance and maintainability.  
 - Summary of relationships:  
   - `Products[product_code]` → `Orders[product_code]`  
