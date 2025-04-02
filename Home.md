@@ -1,0 +1,2 @@
+## Purpose
+This comprehensive Quarterly report presents a high-level business summary tailored for C-suite executives. It also gives insights into their highest-value customers segmented by sales region, provides a detailed analysis of top-performing products categorised by type against their sales targets, and includes a map visual that spotlights the performance metrics of their retail outlets across different territories. 
